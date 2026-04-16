@@ -1,0 +1,1 @@
+# konsolowaKosci2
